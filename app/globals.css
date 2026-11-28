@@ -1808,3 +1808,26 @@ html[data-theme="dark"] .contact-section {
 .portfolio-view {
   display: none;
 }
+/* Fix: portfolio overflowing the viewport on the right */
+.portfolio-section,
+.portfolio-section *,
+.portfolio-section *::before,
+.portfolio-section *::after {
+  box-sizing: border-box;
+}
+
+.portfolio-section {
+  max-width: 100%;
+}
+
+@media (min-width: 701px) {
+  .portfolio-grid {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .portfolio-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
