@@ -1805,3 +1805,6 @@ html[data-theme="dark"] .contact-section {
     display: none;
   }
 }
+.portfolio-view {
+  display: none;
+}
